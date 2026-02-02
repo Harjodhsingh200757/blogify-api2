@@ -1,0 +1,10 @@
+* text=auto
+
+# Don't treat node_modules as text (no EOL conversion)
+node_modules/** -text
+
+# Ensure lockfile uses LF in the repo
+package-lock.json text eol=lf
+
+# Shell scripts should use LF
+*.sh text eol=lf
